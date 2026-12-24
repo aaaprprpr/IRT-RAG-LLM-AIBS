@@ -1,0 +1,332 @@
+.calibration {
+  --cal-border: #e1e7ef;
+  --cal-subtle: #64748b;
+  --cal-ink: #1b293f;
+  --cal-link: #345bd6;
+  color: var(--cal-ink);
+  min-width: 0;
+  container: calibration / inline-size;
+  font-variant-numeric: tabular-nums;
+}
+.calibration .page-head {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.calibration .cal-actions,
+.calibration .cal-tabs,
+.calibration .cal-toolbar,
+.calibration .cal-pager,
+.calibration .cal-bottom,
+.calibration .cal-legend,
+.calibration .cal-validation {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.calibration .cal-placeholder {
+  min-height: 240px;
+}
+.calibration .cal-tabs,
+.calibration .cal-toolbar,
+.calibration .cal-bottom {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: var(--cal-subtle);
+}
+.calibration .cal-tabs {
+  border-bottom: 1px solid var(--cal-border);
+}
+.calibration .cal-tabs .ant-tabs-nav {
+  margin-bottom: 0;
+}
+.calibration .cal-tabs .ant-tabs-nav::before {
+  border: 0;
+}
+.calibration .cal-tabs .ant-tabs-tab span {
+  margin-left: 5px;
+  color: var(--cal-subtle);
+  font-size: 13px;
+}
+.calibration .cal-tabs .ant-tabs-tab-active span {
+  color: var(--cal-link);
+}
+.calibration .cal-tabs .ant-btn {
+  color: var(--cal-subtle);
+}
+.calibration .cal-toolbar {
+  padding: 14px 0;
+  line-height: 1.65;
+}
+.calibration .cal-pager {
+  gap: 6px;
+  white-space: nowrap;
+}
+.calibration .cal-grid {
+  overflow-x: auto;
+  border: 1px solid var(--cal-border);
+  border-radius: 4px;
+}
+.calibration .cal-grid:focus-visible {
+  outline: 2px solid var(--cal-link);
+  outline-offset: 2px;
+}
+.calibration table {
+  --cal-id: 120px;
+  --cal-theta: 88px;
+  --cal-col: 86px;
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: center;
+  font-size: 13px;
+}
+.calibration th,
+.calibration td {
+  padding: 0 6px;
+  height: 35px;
+  font-weight: 400;
+  text-align: center;
+  border-bottom: 1px solid var(--cal-border);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.calibration thead th {
+  height: 40px;
+  font-weight: 500;
+  color: #42536a;
+  background: #f5f7fb;
+}
+.calibration th:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  text-align: left;
+  padding-left: 16px;
+}
+.calibration table:not(.cal-short) thead th:first-child {
+  width: var(--cal-id);
+}
+.calibration table:not(.cal-short) thead th:nth-child(2) {
+  width: var(--cal-theta);
+}
+.calibration thead button {
+  display: block;
+  width: 100%;
+  padding: 6px 0;
+  border: none;
+  background: transparent;
+  color: var(--cal-link);
+  font: inherit;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+.calibration thead button:hover {
+  text-decoration: underline;
+}
+.calibration tbody th {
+  background: white;
+  font-weight: 500;
+}
+.calibration tbody td:first-of-type {
+  color: #495e75;
+}
+.calibration tbody td:not(:first-of-type) {
+  border-bottom-color: #fff;
+  border-left: 1px solid #fff;
+  font-weight: 500;
+}
+.calibration .cal-pass {
+  color: #15634e;
+  background: #e7f5ef;
+}
+.calibration .cal-fail {
+  color: #934330;
+  background: #fcf0ed;
+}
+.calibration .cal-missing {
+  color: #75869c;
+  background: #f6f7fa;
+}
+.calibration tbody tr:hover > * {
+  box-shadow: inset 0 0 0 99px #345bd60c;
+}
+.calibration tfoot tr > * {
+  background: #f8fafd;
+  font-weight: 500;
+}
+.calibration tfoot tr:last-child > * {
+  border-bottom: 0;
+}
+.calibration .cal-bottom {
+  padding: 16px 0 24px;
+}
+.calibration .cal-legend {
+  gap: 16px;
+}
+.calibration .cal-legend b {
+  display: inline-block;
+  text-align: center;
+  width: 21px;
+  line-height: 21px;
+  margin-right: 3px;
+  border-radius: 3px;
+  font-weight: 500;
+}
+.calibration .cal-validation {
+  padding-top: 16px;
+  border-top: 1px solid var(--cal-border);
+  color: var(--cal-subtle);
+  font-size: 13px;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+}
+.calibration .cal-validation b,
+.calibration .cal-validation strong {
+  color: var(--cal-ink);
+  font-weight: 600;
+}
+.calibration .cal-validation .ant-btn {
+  padding: 0;
+  font-size: 13px;
+}
+.cal-method,
+.cal-upload {
+  color: #495b72;
+  font-size: 14px;
+  line-height: 1.75;
+}
+.cal-method h3 {
+  color: #1b293f;
+  font-size: 16px;
+  margin: 24px 0 8px;
+}
+.cal-method h3:first-child {
+  margin-top: 0;
+}
+.cal-method p {
+  margin: 0 0 10px;
+}
+.cal-method b {
+  color: #1b293f;
+  font-weight: 600;
+}
+.cal-method .cal-equation {
+  padding: 10px 14px;
+  margin: 12px 0;
+  background: #f5f7fb;
+  font-family: Consolas, monospace;
+}
+.cal-method dl,
+.cal-upload dl {
+  margin: 12px 0 16px;
+  padding: 10px 0;
+  border-block: 1px solid #e1e7ef;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 6px 20px;
+}
+.cal-method dd,
+.cal-upload dd {
+  margin: 0;
+}
+.cal-method dd {
+  color: #1b293f;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+.cal-upload {
+  padding: 12px 0 6px;
+}
+.cal-upload .cal-file {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px;
+  gap: 4px;
+  color: #64748b;
+  font-size: 13px;
+}
+.cal-upload .cal-file svg {
+  color: #345bd6;
+  margin-bottom: 4px;
+}
+.cal-upload .cal-file strong {
+  color: #1b293f;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.cal-upload .cal-upload-head {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+.cal-upload dl {
+  grid-template-columns: auto 1fr;
+  font-size: 13px;
+  margin-top: 8px;
+}
+.cal-upload dt {
+  font-family: Consolas, monospace;
+  color: #1b293f;
+}
+.cal-upload .ant-alert {
+  margin-top: 12px;
+}
+@container calibration (max-width: 640px) {
+  .calibration table {
+    --cal-id: 80px;
+    --cal-theta: 62px;
+    --cal-col: 76px;
+  }
+  .calibration th:first-child {
+    padding-left: 8px;
+  }
+  .calibration .page-head {
+    margin-bottom: 12px;
+  }
+  .calibration .cal-actions .ant-btn {
+    padding-inline: 9px;
+    font-size: 13px;
+  }
+  .calibration .cal-tabs {
+    gap: 0;
+  }
+  .calibration .cal-tabs .ant-btn {
+    font-size: 13px;
+    padding-inline: 4px;
+  }
+  .calibration .cal-tabs .ant-tabs-tab + .ant-tabs-tab {
+    margin-left: 18px;
+  }
+  .calibration .cal-tabs .ant-tabs-tab span {
+    display: none;
+  }
+  .calibration .cal-toolbar {
+    display: grid;
+    gap: 6px;
+    padding-bottom: 10px;
+  }
+  .calibration .cal-pager {
+    font-size: 12px;
+  }
+  .calibration .cal-bottom {
+    padding: 12px 0;
+  }
+  .calibration .cal-validation {
+    gap: 6px 12px;
+  }
+  .calibration .cal-pager .ant-pagination-item {
+    min-width: 22px;
+  }
+}
+@container calibration (max-width: 330px) {
+  .calibration .cal-actions .ant-btn-icon {
+    display: none;
+  }
+}

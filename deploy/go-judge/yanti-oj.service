@@ -1,0 +1,24 @@
+[Unit]
+Description=Question Bank - go-judge sandbox
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/yanti-oj
+User=yanti-judge
+Group=yanti-judge
+Delegate=yes
+EnvironmentFile=/etc/yanti-oj/auth.env
+ExecStart=/opt/yanti-oj/go-judge -release -http-addr=127.0.0.1:15050 -parallelism=1 -pre-fork=1 -copy-out-limit=16m -output-limit=32m -file-timeout=5m -src-prefix=/opt/yanti-oj/empty -no-fallback -cgroup-prefix=yanti-judge
+Restart=on-failure
+RestartSec=5
+CPUQuota=100%
+MemoryMax=800M
+TasksMax=128
+NoNewPrivileges=true
+PrivateTmp=yes
+ProtectHome=yes
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

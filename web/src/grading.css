@@ -1,0 +1,47 @@
+.grading .grade-heading,
+.grade-tools,
+.grade-footer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.grading .grade-heading {
+  justify-content: space-between;
+  margin: 8px 0 14px;
+}
+.grading .grade-heading h3 {
+  margin: 0 0 6px;
+}
+.grade-tools {
+  margin: 12px 0;
+}
+.grade-footer > div {
+  flex: 1 1 150px;
+  text-align: left;
+  font-size: 13px;
+}
+.grade-list {
+  max-height: 46vh;
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+.grade-row {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr) minmax(0, 1fr) 36px;
+  gap: 8px;
+  margin: 10px 0;
+  align-items: center;
+}
+.grade-row span {
+  color: var(--muted);
+}
+.grade-labels {
+  font-size: 13px;
+  margin: 16px 0 0;
+}
+.grade-row textarea {
+  font:
+    14px/1.6 Consolas,
+    monospace;
+}

@@ -1,0 +1,49 @@
+# 学校原始资料是毕设依据，技术点资料仅供参考，两者均保留在本地
+/学校资料/
+/技术点资料/
+
+# 根目录的旧前端原型
+/index.html
+
+# 本地题库、运行环境与实验记录
+/.runtime/
+/发布/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+
+# 本地配置与密钥
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# 判题服务的本机配对信息、凭证和下载的 Linux 可执行文件
+auth.env
+tunnel
+tunnel.pub
+known_hosts
+/deploy/go-judge/profile.json
+/deploy/go-judge/go-judge
+/judge/profile.json
+
+# Python 虚拟环境与缓存
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# 前端依赖与构建产物
+node_modules/
+dist/
+.vite/
+
+# 日志、临时文件与系统文件
+*.log
+/_临时可清理*/
+~$*
+Thumbs.db
+Desktop.ini
+.DS_Store
