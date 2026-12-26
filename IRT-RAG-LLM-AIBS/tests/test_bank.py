@@ -7,6 +7,7 @@ import pytest
 
 from app.bank import Bank, extract_constraints, school_coverage, school_items, school_unmatched
 from app.knowledge import LESSONS
+from app.paths import SCHOOL
 
 
 @pytest.fixture
@@ -160,9 +161,6 @@ def test_topic_association_uses_only_observed_tags(tmp_path):
         {"name": "搜索", "via": "图论与树论", "count": 1, "score": 0.70711}
     ]
     assert bank.related_skills(rows[1]) == []
-
-
-SCHOOL = Path(__file__).resolve().parents[1] / "学校资料" / "skill_map"
 
 
 @pytest.mark.skipif(not (SCHOOL / "skill_map.json").exists(), reason="本地未提供学校数据")

@@ -2,15 +2,15 @@
 
 import inspect
 import os
-from pathlib import Path
 import re
 
 import pytest
 
 from app.oj_cases import SUITES
+from app.paths import SCHOOL as SCHOOL_DATA
 
 
-SCHOOL = Path(__file__).resolve().parents[1] / "学校资料" / "skill_map" / "cleaned_problems"
+SCHOOL = SCHOOL_DATA / "cleaned_problems"
 SAMPLE = re.compile(
     r"### 输入 #(\d+)\s*```\w*\n(.*?)\n```\s*### 输出 #\1\s*```\w*\n(.*?)\n```",
     re.DOTALL,

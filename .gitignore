@@ -6,8 +6,8 @@
 /index.html
 
 # 本地题库、运行环境与实验记录
-/.runtime/
-/发布/
+.runtime/
+发布/
 *.sqlite3
 *.sqlite3-wal
 *.sqlite3-shm
@@ -23,9 +23,9 @@ auth.env
 tunnel
 tunnel.pub
 known_hosts
-/deploy/go-judge/profile.json
-/deploy/go-judge/go-judge
-/judge/profile.json
+**/deploy/go-judge/profile.json
+**/deploy/go-judge/go-judge
+**/judge/profile.json
 
 # Python 虚拟环境与缓存
 .venv/
@@ -42,7 +42,7 @@ dist/
 
 # 日志、临时文件与系统文件
 *.log
-/_临时可清理*/
+_临时可清理*/
 ~$*
 Thumbs.db
 Desktop.ini

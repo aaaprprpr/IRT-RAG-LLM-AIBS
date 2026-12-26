@@ -12,11 +12,15 @@ import sys
 from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 
+# Support both direct script execution and python -m tools.oj_data.
+if __name__ == "__main__" and not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 from app import oj_cases as oj
+from app.paths import ROOT
 
 
-ROOT = Path(__file__).resolve().parents[1]
-SOURCES = ROOT / "技术点资料" / "12-代码自动测试" / "仓库"
+SOURCES = ROOT.parent / "技术点资料" / "12-代码自动测试" / "仓库"
 WORK = ROOT / ".runtime" / "oj-tools"
 ASSET = ROOT / "app" / "oj_extra_cases.json"
 SEED = 20261224

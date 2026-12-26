@@ -6,7 +6,6 @@ import csv
 from dataclasses import dataclass
 import io
 import json
-from pathlib import Path
 import re
 import sqlite3
 from threading import Lock
@@ -14,10 +13,7 @@ from uuid import uuid4
 
 from .bank import Bank, school_items, school_coverage
 from .irt import Calibrator
-
-ROOT = Path(__file__).resolve().parents[1]
-SCHOOL = ROOT / "学校资料" / "skill_map"
-RUNTIME = ROOT / ".runtime"
+from .paths import ROOT, RUNTIME, SCHOOL
 
 
 def dump(data):

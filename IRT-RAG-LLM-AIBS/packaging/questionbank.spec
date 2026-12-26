@@ -3,14 +3,15 @@ from pathlib import Path
 from PyInstaller.utils.hooks import collect_dynamic_libs
 
 root = Path(SPECPATH).parent
+school = root.parent / "学校资料" / "skill_map"
 data = [
     (str(root / "web/dist"), "web/dist"),
     (str(root / "app/oj_extra_cases.json"), "app"),
     (str(root / ".runtime/judge/python-3.12.0.wasm"), ".runtime/judge"),
-    (str(root / "学校资料/skill_map/cleaned_problems/*.md"), "学校资料/skill_map/cleaned_problems"),
+    (str(school / "cleaned_problems/*.md"), "学校资料/skill_map/cleaned_problems"),
 ]
 for name in ["clustered_luogu_problem_info.csv","luogu_ques_skill.csv","problem_map.json","skill_map.json"]:
-    data.append((str(root / "学校资料/skill_map" / name), "学校资料/skill_map"))
+    data.append((str(school / name), "学校资料/skill_map"))
 a = Analysis(
     [str(root / "desktop.py")], pathex=[str(root)], datas=data,
     binaries=collect_dynamic_libs("wasmtime"),
