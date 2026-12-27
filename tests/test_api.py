@@ -15,7 +15,7 @@ from app.library import SCHOOL
 
 
 pytestmark = pytest.mark.skipif(
-    not (SCHOOL / "cleaned_problems").is_dir(), reason="需要本地学校资料/skill_map"
+    not (SCHOOL / "cleaned_problems").is_dir(), reason="需要项目内的 data/skill_map"
 )
 DELETE_HEADERS = {"X-Bank-Request": "1"}
 

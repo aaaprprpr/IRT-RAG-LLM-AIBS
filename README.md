@@ -9,7 +9,7 @@ Design and Implementation of an IRT-Guided and RAG-Enhanced LLM-Based Algorithmi
 | 后端 | Windows 64 位，Python 3.12，FastAPI、Uvicorn，数据保存在 SQLite 中 |
 | 前端 | Node.js 24、npm，使用 React、TypeScript、Vite 和 Ant Design |
 | 桌面端 | pywebview 和 Microsoft Edge WebView2 运行时 |
-| 题库数据 | 源码运行时读取 `..\学校资料\skill_map\`。`学校资料` 与 `IRT-RAG-LLM-AIBS` 两个目录同级 |
+| 题库数据 | 题面、知识点映射和提交统计随项目存放在 `data\skill_map\` |
 | 模型 | 题目生成和独立解题均通过 DeepSeek Harness 调用 DeepSeek V4.1 Flash。使用前需登录并启用网关，默认端口为 `8326` |
 | 判题 | 本地使用 WASI 运行 Python 3.12。通过 SSH 连接服务器上的 go-judge 后，作答区支持 Python、Java、C 和 C++ |
 
@@ -30,7 +30,7 @@ call .venv\Scripts\activate.bat
 
 **首次配置源码环境**
 
-确认 `..\学校资料\skill_map\` 中包含 `cleaned_problems` 题面目录、`problem_map.json`、`skill_map.json`、`luogu_ques_skill.csv` 和 `clustered_luogu_problem_info.csv`。首次安装需要联网。
+确认 `data\skill_map\` 中包含 `cleaned_problems` 题面目录、`problem_map.json`、`skill_map.json`、`luogu_ques_skill.csv` 和 `clustered_luogu_problem_info.csv`。首次安装需要联网。
 
 ```bat
 python -m venv .venv

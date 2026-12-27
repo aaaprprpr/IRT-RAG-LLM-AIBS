@@ -20,7 +20,7 @@ from app import oj_cases as oj
 from app.paths import ROOT
 
 
-SOURCES = ROOT.parent / "技术点资料" / "12-代码自动测试" / "仓库"
+SOURCES = ROOT / "tools" / "vendor"
 WORK = ROOT / ".runtime" / "oj-tools"
 ASSET = ROOT / "app" / "oj_extra_cases.json"
 SEED = 20261224

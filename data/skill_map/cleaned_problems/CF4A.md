@@ -1,0 +1,23 @@
+# CF4A Watermelon (CF4A)
+## 题目描述
+一个炎热的夏天，Pete 和他的朋友 Billy 感到十分口渴，于是在西瓜摊上买了一个重 $w$ 公斤的西瓜。
+他们回到家准备分西瓜。因为两个人都十分喜爱偶数，所以他们俩希望分出来的两块西瓜的重量都是偶数公斤。帮助他们判断是否可能做到这一点。
+## 输入格式
+一行一个整数 $w\,(1\le w\le100)$。
+## 输出格式
+如果可以按照他们的意愿分配西瓜，输出 `YES`；否则输出 `NO`。
+### 样例 #1 解释
+他们可以将西瓜分成 $2$ 公斤和 $6$ 公斤。
+-----
+翻译 By @[Eason_cyx](https://www.luogu.com.cn/user/741244)。
+## 输入输出样例 #1
+### 输入 #1
+```
+8
+```
+### 输出 #1
+```
+YES
+```
+## 说明/提示
+For example, the boys can divide the watermelon into two parts of 2 and 6 kilos respectively (another variant — two parts of 4 and 4 kilos).
